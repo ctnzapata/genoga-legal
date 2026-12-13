@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; --acento: #2e7d5b; }
+body {
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+}
+h1 { font-size: 1.8rem; line-height: 1.2; margin-bottom: .25rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+a { color: var(--acento); }
+.fecha { opacity: .7; margin-top: 0; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .95rem; margin-bottom: 2rem; }
+.idioma { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #8884; }
+@media (prefers-color-scheme: dark) { :root { --acento: #7fd1a8; } }
